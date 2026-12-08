@@ -1,26 +1,18 @@
-# VMC Buses — Final Polished Build
+# VMC Buses — Vadodara City Transit
 
-Self-contained static VMC Vadodara city-bus project. The full route database and translations are embedded in `index.html` and also provided as source backups.
+Polished, zero-build static web app for **Vadodara Municipal Corporation (VMC) City Buses & PM e-Buses**. Works directly by opening `index.html` or deploying to GitHub Pages, Netlify, or any static host.
 
-## Main files
-- `index.html` — runnable website shell with embedded database and translations.
-- `app.js` — application logic: search, exact route matching, fare calculation, NOVA AI, GPS nearby stops, map and road routing.
-- `styles.css` — UI styling and responsive layout.
-- `data.js` — database/translation source backup.
-- `data/routes.json` — route database backup.
-- `data/stops.json` — canonical stop index with coordinates and served routes.
-- `data/translations.json` — UI and stop translations.
+## Files
+- `index.html` — Semantic page shell, journey planner, route workspace, interactive map, and NOVA AI drawer.
+- `styles.css` — Token-driven daylight and night-commute design system with responsive layouts.
+- `app.js` — Search & keyboard autocomplete, direct + 1-transfer route matching, fleet filtering, reverse-direction timeline, distance/time/fare calculator, GPS nearby stops, Leaflet + OSRM road routing, and NOVA AI assistant.
+- `data.js` — Bundled `window.VMC_ROUTES` and `window.VMC_TRANSLATIONS` (English, Gujarati, Hindi) so the app works offline and via `file://`.
+- `routes.json`, `stops.json`, `translations.json` — Complete JSON database backups (all 12 routes, 122 stops, and 126 stop translations preserved and enriched).
 
-## Map
-Leaflet renders the map with OpenStreetMap tiles. When online, the highlighted route is requested from the public OSRM routing service so the blue route follows roads rather than drawing straight displacement lines. If the routing service is temporarily unavailable, the stored route geometry remains visible instead of breaking the website.
-
-## Nearby Stops
-Nearby search uses the device's high-accuracy GPS and compares the GPS point against every unique stop coordinate in the project database. It watches briefly for a more accurate Android GPS fix before presenting the nearest stops.
-
-## Run
-Open `index.html` directly for the core UI, or deploy the folder to Netlify/GitHub Pages/another static host. Internet access is required for the map tiles and road-routing service.
-
-Cinematic intro added as a visual-only layer. Existing application content/data remain unchanged.
-
-## Bus timings
-The bus cards now show a prototype service-frequency and next-bus estimate. Frequency is derived from the number of stops: up to 5 stops = 30 min, 6–9 = 45 min, 10–15 = 60 min, and 16+ = 75 min. The next-bus value is randomized once per browser session for each route so it does not jump on every repaint.
+## Features
+- **4 Search Modes**: `From → To` (with swap button & popular trip chips), `Bus Number`, `Search by Route / Stop`, and `Nearby Places`.
+- **Direct & 1-Transfer Routing**: Finds direct buses first and computes 1-transfer interchange connections when no single bus covers both stops.
+- **Fleet Filtering**: Filter between all routes, **PM eBus (AC Electric)**, and **City Non-AC** buses.
+- **Interactive Timeline & Fare Calculator**: Click any two stops on the timeline or dropdowns to compute distance, estimated travel time, and fare (`₹5` for first 3 km + `₹2` per additional 1.5 km), with forward/reverse route toggling.
+- **Interactive Route Map**: Leaflet + OpenStreetMap with OSRM road-following geometry, clickable stop popups showing connecting buses, clean/all label toggle, and GPS nearby-stop detection.
+- **Multilingual & Dual Theme**: Full English, Gujarati (`ગુજરાતી`), and Hindi (`हिन्दी`) UI & stop names, plus Light & Dark themes.
