@@ -105,7 +105,16 @@
                "clickStopHint":  "Tap any two stops below to measure distance \u0026 fare",
                "connectingVia":  "Connecting routes via",
                "pmEbus":  "PM eBus",
-               "nonAcCity":  "Non-AC City"
+               "nonAcCity":  "Non-AC City",
+               "noDirectExplain":  "No direct bus runs between {from} and {to}. Take Bus {bus1} from {from} to {hub}, then take Bus {bus2} from {hub2} to {to}.",
+               "noBusRunning":  "No bus is currently running between these two stops.",
+               "directBusAvailable":  "Direct bus available",
+               "noDirectTransferTitle":  "No direct bus — 1-transfer connection",
+               "searchingPlace":  "Checking place location in Vadodara…",
+               "noStopWithin500m":  "\"{place}\" is not in our stop list and no bus stop was found within a 500m radius.",
+               "step2Take":  "Step 2: Take Bus",
+               "nearest500mFound":  "\"{place}\" is not in our stop list, but buses come to {stop} (~{meters} m away).",
+               "step1Take":  "Step 1: Take Bus"
            },
     "gu":  {
                "brand":  "VMC Buses",
@@ -213,7 +222,16 @@
                "clickStopHint":  "અંતર અને ભાડું માપવા નીચેના કોઈપણ બે સ્ટોપ પસંદ કરો",
                "connectingVia":  "જોડતા રૂટ:",
                "pmEbus":  "PM eBus",
-               "nonAcCity":  "Non-AC સિટી"
+               "nonAcCity":  "Non-AC સિટી",
+               "noDirectExplain":  "{from} અને {to} વચ્ચે સીધી બસ નથી. {from} થી {hub} માટે બસ {bus1} લો, પછી {hub2} થી {to} માટે બસ {bus2} લો.",
+               "noBusRunning":  "હાલમાં આ બંને સ્ટોપ વચ્ચે કોઈ બસ ચાલતી નથી.",
+               "directBusAvailable":  "સીધી બસ ઉપલબ્ધ છે",
+               "noDirectTransferTitle":  "સીધી બસ નથી — 1-ટ્રાન્સફર જોડાણ",
+               "searchingPlace":  "વડોદરામાં સ્થળનું લોકેશન તપાસી રહ્યા છીએ…",
+               "noStopWithin500m":  "\"{place}\" અમારી સ્ટોપ યાદીમાં નથી અને 500 મીટર ત્રિજ્યામાં કોઈ બસ સ્ટોપ મળ્યો નથી.",
+               "step2Take":  "પગલું 2: બસ લો",
+               "nearest500mFound":  "\"{place}\" અમારી સ્ટોપ યાદીમાં નથી, પરંતુ બસ {stop} (લગભગ {meters} મી. દૂર) પર આવે છે.",
+               "step1Take":  "પગલું 1: બસ લો"
            },
     "hi":  {
                "brand":  "VMC Buses",
@@ -321,7 +339,16 @@
                "clickStopHint":  "दूरी और किराया देखने के लिए नीचे कोई भी दो स्टॉप चुनें",
                "connectingVia":  "कनेक्टिंग रूट:",
                "pmEbus":  "PM eBus",
-               "nonAcCity":  "Non-AC सिटी"
+               "nonAcCity":  "Non-AC सिटी",
+               "noDirectExplain":  "{from} और {to} के बीच सीधी बस नहीं है। {from} से {hub} के लिए बस {bus1} लें, फिर {hub2} से {to} के लिए बस {bus2} लें।",
+               "noBusRunning":  "फिलहाल इन दोनों स्टॉप के बीच कोई बस नहीं चल रही है।",
+               "directBusAvailable":  "सीधी बस उपलब्ध है",
+               "noDirectTransferTitle":  "सीधी बस नहीं — 1-ट्रांसफर कनेक्शन",
+               "searchingPlace":  "वडोदरा में स्थान का लोकेशन जांच रहे हैं…",
+               "noStopWithin500m":  "\"{place}\" हमारी स्टॉप सूची में नहीं है और 500 मीटर के दायरे में कोई बस स्टॉप नहीं मिला।",
+               "step2Take":  "चरण 2: बस लें",
+               "nearest500mFound":  "\"{place}\" हमारी स्टॉप सूची में नहीं है, लेकिन बस {stop} (लगभग {meters} मी. दूर) पर आती है।",
+               "step1Take":  "चरण 1: बस लें"
            },
     "stopNames":  {
                       "Station":  {
@@ -827,6 +854,150 @@
                       "Shreyas Vidyalay":  {
                                                "gu":  "શ્રેયસ વિદ્યાલય",
                                                "hi":  "श्रेयस विद्यालय"
-                                           }
+                                           },
+                      "Manjalpur Gam":  {
+                                            "hi":  "मांजलपुर गांव",
+                                            "gu":  "માંજલપુર ગામ"
+                                        },
+                      "Atladara":  {
+                                       "hi":  "अटलादरा",
+                                       "gu":  "અટલાદરા"
+                                   },
+                      "Tarsali":  {
+                                      "hi":  "तरसाली",
+                                      "gu":  "તરસાલી"
+                                  },
+                      "Waghodia Road":  {
+                                            "hi":  "वाघोडिया रोड",
+                                            "gu":  "વાઘોડિયા રોડ"
+                                        },
+                      "Tulsidham Char Rasta":  {
+                                                   "hi":  "तुलसीधाम चार रास्ता",
+                                                   "gu":  "તુલસીધામ ચાર રસ્તા"
+                                               },
+                      "Mahavir Hall":  {
+                                           "hi":  "महावीर हॉल",
+                                           "gu":  "મહાવીર હોલ"
+                                       },
+                      "Panigate":  {
+                                       "hi":  "पानीगेट",
+                                       "gu":  "પાણીગેટ"
+                                   },
+                      "Tower":  {
+                                    "hi":  "टावर",
+                                    "gu":  "ટાવર"
+                                },
+                      "Manjalpur":  {
+                                        "hi":  "मांजलपुर",
+                                        "gu":  "માંજલપુર"
+                                    },
+                      "Akota":  {
+                                    "hi":  "अकोटा",
+                                    "gu":  "અકોટા"
+                                },
+                      "Darbar Chokdi":  {
+                                            "hi":  "दरबार चौकड़ी",
+                                            "gu":  "દરબાર ચોકડી"
+                                        },
+                      "Vrundavan Char Rasta":  {
+                                                   "hi":  "वृंदावन चार रास्ता",
+                                                   "gu":  "વૃંદાવન ચાર રસ્તા"
+                                               },
+                      "Bajwa":  {
+                                    "hi":  "बाजवा",
+                                    "gu":  "બાજવા"
+                                },
+                      "Mandvi":  {
+                                     "hi":  "मांडवी",
+                                     "gu":  "માંડવી"
+                                 },
+                      "Ravipark":  {
+                                       "hi":  "रविपार्क",
+                                       "gu":  "રવિપાર્ક"
+                                   },
+                      "Makarpura GIDC":  {
+                                             "hi":  "मकरपुरा GIDC",
+                                             "gu":  "મકરપુરા GIDC"
+                                         },
+                      "Harinagar":  {
+                                        "hi":  "हरिनगर",
+                                        "gu":  "હરિનગર"
+                                    },
+                      "Panigate Tanki":  {
+                                             "hi":  "पानीगेट टंकी",
+                                             "gu":  "પાણીગેટ ટાંકી"
+                                         },
+                      "Soma Talav":  {
+                                         "hi":  "सोमा तालाव",
+                                         "gu":  "સોમા તળાવ"
+                                     },
+                      "Kalp Vruksh":  {
+                                          "hi":  "कल्पवृक्ष",
+                                          "gu":  "કલ્પવૃક્ષ"
+                                      },
+                      "Pratapnagar":  {
+                                          "hi":  "प्रतापनगर",
+                                          "gu":  "પ્રતાપનગર"
+                                      },
+                      "ITI Gorwa":  {
+                                        "hi":  "ITI गोरवा",
+                                        "gu":  "ITI ગોરવા"
+                                    },
+                      "Raopura":  {
+                                      "hi":  "रावपुरा",
+                                      "gu":  "રાવપુરા"
+                                  },
+                      "Gorwa":  {
+                                    "hi":  "गोरवा",
+                                    "gu":  "ગોરવા"
+                                },
+                      "Nyay Mandir":  {
+                                          "hi":  "न्याय मंदिर",
+                                          "gu":  "ન્યાય મંદિર"
+                                      },
+                      "Subhanpura":  {
+                                         "hi":  "सुभानपुरा",
+                                         "gu":  "સુભાનપુરા"
+                                     },
+                      "Chokhandi":  {
+                                        "hi":  "चोखण्डी",
+                                        "gu":  "ચોખંડી"
+                                    },
+                      "Dabhoi Bypass":  {
+                                            "hi":  "डभोई बाईपास",
+                                            "gu":  "ડભોઈ બાયપાસ"
+                                        },
+                      "Parivar Char Rasta":  {
+                                                 "hi":  "परिवार चार रास्ता",
+                                                 "gu":  "પરિવાર ચાર રસ્તા"
+                                             },
+                      "Uma Char Rasta":  {
+                                             "hi":  "उमा चार रास्ता",
+                                             "gu":  "ઉમા ચાર રસ્તા"
+                                         },
+                      "Radhe Residency":  {
+                                              "hi":  "राधे रेसीडेंसी",
+                                              "gu":  "રાધે રેસીડેન્સી"
+                                          },
+                      "Alkapuri":  {
+                                       "hi":  "अलकापुरी",
+                                       "gu":  "અલકાપુરી"
+                                   },
+                      "Yash Complex":  {
+                                           "hi":  "यश कॉम्प्लेक्स",
+                                           "gu":  "યશ કોમ્પ્લેક્સ"
+                                       },
+                      "Panchvati":  {
+                                        "hi":  "पंचवटी",
+                                        "gu":  "પંચવટી"
+                                    },
+                      "Kisanwadi":  {
+                                        "hi":  "किसानवाड़ी",
+                                        "gu":  "કિસાનવાડી"
+                                    },
+                      "Race Course Circle":  {
+                                                 "hi":  "रेसकोर्स सर्कल",
+                                                 "gu":  "રેસકોર્સ સર્કલ"
+                                             }
                   }
 }

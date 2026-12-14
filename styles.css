@@ -762,6 +762,58 @@ body.dark .bot-pill {
   border: 1px solid rgba(37, 99, 235, 0.25);
 }
 
+.transfer-section.is-direct {
+  background: rgba(15, 118, 110, 0.1);
+  border-color: rgba(15, 118, 110, 0.3);
+}
+
+.transfer-section.is-direct .transfer-title {
+  color: var(--brand);
+  margin-bottom: 0;
+}
+
+.transfer-section.is-empty {
+  background: rgba(220, 38, 38, 0.08);
+  border-color: rgba(220, 38, 38, 0.28);
+}
+
+.transfer-section.is-empty .transfer-title {
+  color: #dc2626;
+  margin-bottom: 0;
+}
+
+.transfer-section.is-nearby-hint {
+  background: rgba(15, 118, 110, 0.1);
+  border-color: rgba(15, 118, 110, 0.3);
+  margin-bottom: 8px;
+}
+
+.transfer-explain {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text);
+  margin: 0 0 8px;
+}
+
+.gmaps-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--brand);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  text-decoration: none;
+}
+
+.gmaps-link:hover {
+  border-color: var(--brand);
+}
+
 .transfer-title {
   font-size: 12px;
   font-weight: 800;

@@ -1,1259 +1,1668 @@
 [
-  {
-    "name": "Station",
-    "coordinates": [
-      22.3073,
-      73.1815
-    ],
-    "routes": [
-      "6",
-      "9",
-      "11",
-      "15A",
-      "18",
-      "19"
-    ]
-  },
-  {
-    "name": "Kalaghoda Circle",
-    "coordinates": [
-      22.3056,
-      73.1848
-    ],
-    "routes": [
-      "6",
-      "9",
-      "11",
-      "15A",
-      "18"
-    ]
-  },
-  {
-    "name": "Kirti Stambh",
-    "coordinates": [
-      22.2875,
-      73.193
-    ],
-    "routes": [
-      "6",
-      "9",
-      "11",
-      "E5"
-    ]
-  },
-  {
-    "name": "Lalbagh Bridge",
-    "coordinates": [
-      22.2918,
-      73.188
-    ],
-    "routes": [
-      "6",
-      "15A"
-    ]
-  },
-  {
-    "name": "Shreyas Vidyalay",
-    "coordinates": [
-      22.294,
-      73.1897
-    ],
-    "routes": [
-      "6",
-      "E6"
-    ]
-  },
-  {
-    "name": "Susen Circle",
-    "coordinates": [
-      22.2805,
-      73.201
-    ],
-    "routes": [
-      "6",
-      "E6"
-    ]
-  },
-  {
-    "name": "Makarpura Bus Depot",
-    "coordinates": [
-      22.2587,
-      73.1963
-    ],
-    "routes": [
-      "6",
-      "E6"
-    ]
-  },
-  {
-    "name": "Maneja",
-    "coordinates": [
-      22.2468,
-      73.1967
-    ],
-    "routes": [
-      "6",
-      "E6"
-    ]
-  },
-  {
-    "name": "Alamgir",
-    "coordinates": [
-      22.2155,
-      73.1885
-    ],
-    "routes": [
-      "6",
-      "E6"
-    ]
-  },
-  {
-    "name": "Varnama",
-    "coordinates": [
-      22.184,
-      73.171
-    ],
-    "routes": [
-      "6",
-      "E6"
-    ]
-  },
-  {
-    "name": "Por Village",
-    "coordinates": [
-      22.155,
-      73.16
-    ],
-    "routes": [
-      "6",
-      "E6"
-    ]
-  },
-  {
-    "name": "Por GIDC",
-    "coordinates": [
-      22.141,
-      73.151
-    ],
-    "routes": [
-      "6"
-    ]
-  },
-  {
-    "name": "Vadodara Central Jail",
-    "coordinates": [
-      22.3117,
-      73.1885
-    ],
-    "routes": [
-      "11"
-    ]
-  },
-  {
-    "name": "Gujarat Police Station of Vadodara",
-    "coordinates": [
-      22.309,
-      73.191
-    ],
-    "routes": [
-      "11"
-    ]
-  },
-  {
-    "name": "Shikshakti Circle",
-    "coordinates": [
-      22.306,
-      73.194
-    ],
-    "routes": [
-      "11"
-    ]
-  },
-  {
-    "name": "Badamdi Bagh",
-    "coordinates": [
-      22.2945,
-      73.1993
-    ],
-    "routes": [
-      "11",
-      "E5"
-    ]
-  },
-  {
-    "name": "Maharaja Sayajirao III Statue",
-    "coordinates": [
-      22.3035,
-      73.1905
-    ],
-    "routes": [
-      "15A"
-    ]
-  },
-  {
-    "name": "Central Bank of India (Raopura)",
-    "coordinates": [
-      22.3028,
-      73.193
-    ],
-    "routes": [
-      "15A"
-    ]
-  },
-  {
-    "name": "Kashi Vishwanath Mandir",
-    "coordinates": [
-      22.2938,
-      73.1935
-    ],
-    "routes": [
-      "15A"
-    ]
-  },
-  {
-    "name": "Nandi Maharaj Statue",
-    "coordinates": [
-      22.2908,
-      73.1915
-    ],
-    "routes": [
-      "15A"
-    ]
-  },
-  {
-    "name": "Diwaliba Society",
-    "coordinates": [
-      22.2878,
-      73.19
-    ],
-    "routes": [
-      "15A"
-    ]
-  },
-  {
-    "name": "Kubereshwar Mahadev Mandir",
-    "coordinates": [
-      22.282,
-      73.188
-    ],
-    "routes": [
-      "15A"
-    ]
-  },
-  {
-    "name": "GIDC",
-    "coordinates": [
-      22.282,
-      73.188
-    ],
-    "routes": [
-      "15A"
-    ]
-  },
-  {
-    "name": "Rosary School",
-    "coordinates": [
-      22.3125,
-      73.188
-    ],
-    "routes": [
-      "18"
-    ]
-  },
-  {
-    "name": "Bull Circle / Pavilion Circle",
-    "coordinates": [
-      22.315,
-      73.1935
-    ],
-    "routes": [
-      "18"
-    ]
-  },
-  {
-    "name": "Fatehgunj",
-    "coordinates": [
-      22.318,
-      73.198
-    ],
-    "routes": [
-      "18"
-    ]
-  },
-  {
-    "name": "Delux",
-    "coordinates": [
-      22.319,
-      73.193
-    ],
-    "routes": [
-      "18"
-    ]
-  },
-  {
-    "name": "Abhilasha Circle",
-    "coordinates": [
-      22.32,
-      73.186
-    ],
-    "routes": [
-      "18"
-    ]
-  },
-  {
-    "name": "Chanakya Puri Circle",
-    "coordinates": [
-      22.321,
-      73.1795
-    ],
-    "routes": [
-      "18"
-    ]
-  },
-  {
-    "name": "Ayappa Ground / Samras Boys Hostel",
-    "coordinates": [
-      22.322,
-      73.1725
-    ],
-    "routes": [
-      "18"
-    ]
-  },
-  {
-    "name": "Harni",
-    "coordinates": [
-      22.324,
-      73.167
-    ],
-    "routes": [
-      "18"
-    ]
-  },
-  {
-    "name": "Dumad / Sama Village",
-    "coordinates": [
-      22.327,
-      73.161
-    ],
-    "routes": [
-      "18"
-    ]
-  },
-  {
-    "name": "Niji Nursery",
-    "coordinates": [
-      22.315,
-      73.153
-    ],
-    "routes": [
-      "19"
-    ]
-  },
-  {
-    "name": "Chhani Jakat Naka",
-    "coordinates": [
-      22.3254,
-      73.1939
-    ],
-    "routes": [
-      "19"
-    ]
-  },
-  {
-    "name": "Chhani 4 Rasta",
-    "coordinates": [
-      22.321,
-      73.181
-    ],
-    "routes": [
-      "19"
-    ]
-  },
-  {
-    "name": "Adani Gas CNG Station",
-    "coordinates": [
-      22.373,
-      73.154
-    ],
-    "routes": [
-      "19"
-    ]
-  },
-  {
-    "name": "Ranoli",
-    "coordinates": [
-      22.392,
-      73.145
-    ],
-    "routes": [
-      "19"
-    ]
-  },
-  {
-    "name": "Sayajigunj (Jan Mahel)",
-    "coordinates": [
-      22.325763594822128,
-      73.20336877497814
-    ],
-    "routes": [
-      "E1",
-      "E3"
-    ]
-  },
-  {
-    "name": "Kalaghoda",
-    "coordinates": [
-      22.318491154651685,
-      73.17361344463494
-    ],
-    "routes": [
-      "E1",
-      "E2",
-      "E3",
-      "E4",
-      "E5",
-      "E6"
-    ]
-  },
-  {
-    "name": "Narhari Circle",
-    "coordinates": [
-      22.323581698874122,
-      73.18867700926752
-    ],
-    "routes": [
-      "E1",
-      "E2",
-      "E3",
-      "E4"
-    ]
-  },
-  {
-    "name": "Fatehgunj Post Office",
-    "coordinates": [
-      22.298050131028702,
-      73.16905037938137
-    ],
-    "routes": [
-      "E1",
-      "E2",
-      "E3"
-    ]
-  },
-  {
-    "name": "Genda Circle",
-    "coordinates": [
-      22.31849812221097,
-      73.16861984081896
-    ],
-    "routes": [
-      "E1"
-    ]
-  },
-  {
-    "name": "Chakli Circle",
-    "coordinates": [
-      22.302767885721956,
-      73.18519890909252
-    ],
-    "routes": [
-      "E1"
-    ]
-  },
-  {
-    "name": "Natubhai Circle",
-    "coordinates": [
-      22.324633049228257,
-      73.16602042482265
-    ],
-    "routes": [
-      "E1"
-    ]
-  },
-  {
-    "name": "GMERS Hospital",
-    "coordinates": [
-      22.319907505232912,
-      73.18941014995758
-    ],
-    "routes": [
-      "E1"
-    ]
-  },
-  {
-    "name": "Gotri Lake",
-    "coordinates": [
-      22.295032881091416,
-      73.19383403242125
-    ],
-    "routes": [
-      "E1"
-    ]
-  },
-  {
-    "name": "Sevasi Village",
-    "coordinates": [
-      22.30831437890126,
-      73.18972604074547
-    ],
-    "routes": [
-      "E1"
-    ]
-  },
-  {
-    "name": "Sonarkui",
-    "coordinates": [
-      22.287830460941667,
-      73.19995313043475
-    ],
-    "routes": [
-      "E1"
-    ]
-  },
-  {
-    "name": "Sherkhi Village",
-    "coordinates": [
-      22.31046162103036,
-      73.20615445110246
-    ],
-    "routes": [
-      "E1"
-    ]
-  },
-  {
-    "name": "Daijipura Village",
-    "coordinates": [
-      22.333008407071723,
-      73.18314053723427
-    ],
-    "routes": [
-      "E1"
-    ]
-  },
-  {
-    "name": "Sindhrot Bridge",
-    "coordinates": [
-      22.311843489181793,
-      73.16486863575358
-    ],
-    "routes": [
-      "E1"
-    ]
-  },
-  {
-    "name": "Sayajigunj",
-    "coordinates": [
-      22.320314145711762,
-      73.18046098574845
-    ],
-    "routes": [
-      "E2",
-      "E4",
-      "E6"
-    ]
-  },
-  {
-    "name": "Mahesana Nagar Circle",
-    "coordinates": [
-      22.334073402358417,
-      73.18423710581061
-    ],
-    "routes": [
-      "E2",
-      "E3"
-    ]
-  },
-  {
-    "name": "Nizampura Depot",
-    "coordinates": [
-      22.300589574044867,
-      73.19515020583378
-    ],
-    "routes": [
-      "E2",
-      "E3"
-    ]
-  },
-  {
-    "name": "Chhani Jakatnaka Circle",
-    "coordinates": [
-      22.30435961195102,
-      73.19852111946543
-    ],
-    "routes": [
-      "E2"
-    ]
-  },
-  {
-    "name": "Prakruti Resort",
-    "coordinates": [
-      22.30306890661275,
-      73.18290513782445
-    ],
-    "routes": [
-      "E2"
-    ]
-  },
-  {
-    "name": "Rama Kaka Dairy",
-    "coordinates": [
-      22.307542613599264,
-      73.17417047643163
-    ],
-    "routes": [
-      "E2"
-    ]
-  },
-  {
-    "name": "Gurudwara",
-    "coordinates": [
-      22.300425557893995,
-      73.18145437497981
-    ],
-    "routes": [
-      "E2"
-    ]
-  },
-  {
-    "name": "Gujarat Public School",
-    "coordinates": [
-      22.310877152146084,
-      73.15306634726363
-    ],
-    "routes": [
-      "E2"
-    ]
-  },
-  {
-    "name": "GSFC Fertilizer",
-    "coordinates": [
-      22.327286624906108,
-      73.19469625407218
-    ],
-    "routes": [
-      "E2"
-    ]
-  },
-  {
-    "name": "GSFC University",
-    "coordinates": [
-      22.303789053652974,
-      73.20200047097376
-    ],
-    "routes": [
-      "E2"
-    ]
-  },
-  {
-    "name": "Tapi Hotel",
-    "coordinates": [
-      22.310858721786275,
-      73.17874169557913
-    ],
-    "routes": [
-      "E2"
-    ]
-  },
-  {
-    "name": "Ranoli Village",
-    "coordinates": [
-      22.311605023682027,
-      73.16068359805985
-    ],
-    "routes": [
-      "E2"
-    ]
-  },
-  {
-    "name": "Padamla",
-    "coordinates": [
-      22.29409282215017,
-      73.17820428316456
-    ],
-    "routes": [
-      "E2"
-    ]
-  },
-  {
-    "name": "Sakarda",
-    "coordinates": [
-      22.302682070029093,
-      73.17980699400825
-    ],
-    "routes": [
-      "E2"
-    ]
-  },
-  {
-    "name": "Nandesari Chokdi",
-    "coordinates": [
-      22.295620739279816,
-      73.20672795993252
-    ],
-    "routes": [
-      "E2"
-    ]
-  },
-  {
-    "name": "Abhilasha",
-    "coordinates": [
-      22.330531510517687,
-      73.17055092619475
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "Sports Complex",
-    "coordinates": [
-      22.322536996618748,
-      73.1585015431609
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "Chanakyapuri",
-    "coordinates": [
-      22.32077496966068,
-      73.1952959094835
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "Sama Slaram Mandir",
-    "coordinates": [
-      22.294412662155878,
-      73.18095999590072
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "EME Circle",
-    "coordinates": [
-      22.29449313019122,
-      73.20801573782667
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "VUDA Circle",
-    "coordinates": [
-      22.324556641753887,
-      73.16317729665583
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "Amit Nagar",
-    "coordinates": [
-      22.299298547856385,
-      73.19942012774631
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "Sama Talav",
-    "coordinates": [
-      22.294842857142857,
-      73.15818580724198
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "Sama Canal",
-    "coordinates": [
-      22.299970375246893,
-      73.19114999753403
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "Vemali",
-    "coordinates": [
-      22.307403414209354,
-      73.17493653675233
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "Dumad Chokdi",
-    "coordinates": [
-      22.32253428518499,
-      73.17552256148468
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "Dumad Village",
-    "coordinates": [
-      22.332033776608917,
-      73.18259944417558
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "IOCL Gate",
-    "coordinates": [
-      22.293514529067494,
-      73.19937220337678
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "Asoj",
-    "coordinates": [
-      22.29384285714286,
-      73.1812
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "Manjusar GIDC Gate",
-    "coordinates": [
-      22.31366057856937,
-      73.1862471882647
-    ],
-    "routes": [
-      "E3"
-    ]
-  },
-  {
-    "name": "Kashiba Hospital",
-    "coordinates": [
-      22.31080747989917,
-      73.18044599671182
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Jivan Bharati School",
-    "coordinates": [
-      22.281276708517737,
-      73.17678511181421
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Arya Kanya Vidyalay",
-    "coordinates": [
-      22.283158649920228,
-      73.17280052885489
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Karelibaug Water Tank",
-    "coordinates": [
-      22.310501382756602,
-      73.1852836628208
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Sangam Char Rasta",
-    "coordinates": [
-      22.288271905781315,
-      73.1737921904441
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Airport Circle",
-    "coordinates": [
-      22.28115629794247,
-      73.17776154352536
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Khodiyar Nagar Char Rasta",
-    "coordinates": [
-      22.32423399828538,
-      73.16930536792577
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Vrajdharm Society",
-    "coordinates": [
-      22.311211611782227,
-      73.18582572790541
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Khodiyar Nagar DMart",
-    "coordinates": [
-      22.305759558405065,
-      73.19222072528116
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Sayajipura Talav Chowki",
-    "coordinates": [
-      22.30321555596656,
-      73.18005201229995
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Kamla Nagar Lake",
-    "coordinates": [
-      22.328015238553988,
-      73.19687202897326
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Ajwa Chokdi",
-    "coordinates": [
-      22.323046110796124,
-      73.18209296717968
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Sikandarpura",
-    "coordinates": [
-      22.300811552322884,
-      73.2000732427293
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Madhav Nagar",
-    "coordinates": [
-      22.302838372890655,
-      73.18103622432807
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Nimeta Village",
-    "coordinates": [
-      22.29819857520794,
-      73.1751519199182
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Raval Chokdi",
-    "coordinates": [
-      22.283724552686085,
-      73.18796368510723
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Rayan Talavdi",
-    "coordinates": [
-      22.303253995983784,
-      73.1888546018148
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "Ajwa (Ajwa Garden)",
-    "coordinates": [
-      22.29999043848374,
-      73.17317234462449
-    ],
-    "routes": [
-      "E4"
-    ]
-  },
-  {
-    "name": "SSG Hospital",
-    "coordinates": [
-      22.32353113826442,
-      73.18525412940875
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Kunj Plaza",
-    "coordinates": [
-      22.285201685351023,
-      73.19325236683832
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Lalbagh SRP",
-    "coordinates": [
-      22.315405660186336,
-      73.16651557861586
-    ],
-    "routes": [
-      "E5",
-      "E6"
-    ]
-  },
-  {
-    "name": "Manjalpur Fatak",
-    "coordinates": [
-      22.319229503509174,
-      73.17749096276965
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Vishwamitri Railway Station Bridge",
-    "coordinates": [
-      22.303020493846915,
-      73.18569409263773
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Muj Mahuda (Shivaji Circle)",
-    "coordinates": [
-      22.283523275162413,
-      73.17852416767995
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Akshar Chowk",
-    "coordinates": [
-      22.329662915642746,
-      73.18858451882474
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "BAPS Hospital",
-    "coordinates": [
-      22.318954601711972,
-      73.19218722513605
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Swaminarayan Mandir",
-    "coordinates": [
-      22.305205259997052,
-      73.16373134019597
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Kia Car Showroom",
-    "coordinates": [
-      22.326313383865898,
-      73.19078356695691
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Bil Chokdi",
-    "coordinates": [
-      22.320887125005143,
-      73.19004306925086
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Hazrat Geban Dargah",
-    "coordinates": [
-      22.32604621132293,
-      73.17422228928562
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Water Resource College",
-    "coordinates": [
-      22.30635801327096,
-      73.1708516641385
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Lakshmipura",
-    "coordinates": [
-      22.325476824562262,
-      73.20302631192493
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Sangama",
-    "coordinates": [
-      22.291293040710666,
-      73.17051207382583
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Padra",
-    "coordinates": [
-      22.322123585543228,
-      73.19840815718058
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "M.K. Amin College",
-    "coordinates": [
-      22.322246796220377,
-      73.17109001956717
-    ],
-    "routes": [
-      "E5"
-    ]
-  },
-  {
-    "name": "Narmada Bhavan",
-    "coordinates": [
-      22.314161469241103,
-      73.18895141121256
-    ],
-    "routes": [
-      "E6"
-    ]
-  },
-  {
-    "name": "Kirti Stambh Three Roads",
-    "coordinates": [
-      22.28316509901002,
-      73.19436816530158
-    ],
-    "routes": [
-      "E6"
-    ]
-  },
-  {
-    "name": "Spandan Circle",
-    "coordinates": [
-      22.3202520515964,
-      73.16811265051754
-    ],
-    "routes": [
-      "E6"
-    ]
-  },
-  {
-    "name": "Bhavans Circle",
-    "coordinates": [
-      22.319013974258656,
-      73.19304592389618
-    ],
-    "routes": [
-      "E6"
-    ]
-  },
-  {
-    "name": "Maretha Jambuva MGVCL",
-    "coordinates": [
-      22.29670246424855,
-      73.20540649254548
-    ],
-    "routes": [
-      "E6"
-    ]
-  },
-  {
-    "name": "Por G.I.D.C.",
-    "coordinates": [
-      22.302922921690698,
-      73.18492420400388
-    ],
-    "routes": [
-      "E6"
-    ]
-  }
+    {
+        "name":  "Station",
+        "coordinates":  [
+                            22.3073,
+                            73.1815
+                        ],
+        "routes":  [
+                       "6",
+                       "9",
+                       "11",
+                       "15A",
+                       "18",
+                       "19",
+                       "1",
+                       "2",
+                       "3B",
+                       "3C",
+                       "5",
+                       "7",
+                       "8",
+                       "10",
+                       "10A",
+                       "11A",
+                       "16",
+                       "25",
+                       "31"
+                   ]
+    },
+    {
+        "name":  "Kalaghoda Circle",
+        "coordinates":  [
+                            22.3056,
+                            73.1848
+                        ],
+        "routes":  [
+                       "6",
+                       "9",
+                       "11",
+                       "15A",
+                       "18",
+                       "1",
+                       "2",
+                       "3B",
+                       "3C",
+                       "5",
+                       "7",
+                       "8",
+                       "11A"
+                   ]
+    },
+    {
+        "name":  "Kirti Stambh",
+        "coordinates":  [
+                            22.2875,
+                            73.193
+                        ],
+        "routes":  [
+                       "6",
+                       "9",
+                       "11",
+                       "E5",
+                       "3C",
+                       "10A"
+                   ]
+    },
+    {
+        "name":  "Lalbagh Bridge",
+        "coordinates":  [
+                            22.2918,
+                            73.188
+                        ],
+        "routes":  [
+                       "6",
+                       "15A",
+                       "8",
+                       "10"
+                   ]
+    },
+    {
+        "name":  "Shreyas Vidyalay",
+        "coordinates":  [
+                            22.294,
+                            73.1897
+                        ],
+        "routes":  [
+                       "6",
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Susen Circle",
+        "coordinates":  [
+                            22.2805,
+                            73.201
+                        ],
+        "routes":  [
+                       "6",
+                       "E6",
+                       "10"
+                   ]
+    },
+    {
+        "name":  "Makarpura Bus Depot",
+        "coordinates":  [
+                            22.2587,
+                            73.1963
+                        ],
+        "routes":  [
+                       "6",
+                       "E6",
+                       "10"
+                   ]
+    },
+    {
+        "name":  "Maneja",
+        "coordinates":  [
+                            22.2468,
+                            73.1967
+                        ],
+        "routes":  [
+                       "6",
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Alamgir",
+        "coordinates":  [
+                            22.2155,
+                            73.1885
+                        ],
+        "routes":  [
+                       "6",
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Varnama",
+        "coordinates":  [
+                            22.184,
+                            73.171
+                        ],
+        "routes":  [
+                       "6",
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Por Village",
+        "coordinates":  [
+                            22.155,
+                            73.16
+                        ],
+        "routes":  [
+                       "6",
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Por GIDC",
+        "coordinates":  [
+                            22.141,
+                            73.151
+                        ],
+        "routes":  [
+                       "6"
+                   ]
+    },
+    {
+        "name":  "Vadodara Central Jail",
+        "coordinates":  [
+                            22.3117,
+                            73.1885
+                        ],
+        "routes":  [
+                       "11",
+                       "10"
+                   ]
+    },
+    {
+        "name":  "Gujarat Police Station of Vadodara",
+        "coordinates":  [
+                            22.309,
+                            73.191
+                        ],
+        "routes":  [
+                       "11"
+                   ]
+    },
+    {
+        "name":  "Shikshakti Circle",
+        "coordinates":  [
+                            22.306,
+                            73.194
+                        ],
+        "routes":  [
+                       "11"
+                   ]
+    },
+    {
+        "name":  "Badamdi Bagh",
+        "coordinates":  [
+                            22.2945,
+                            73.1993
+                        ],
+        "routes":  [
+                       "11",
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Maharaja Sayajirao III Statue",
+        "coordinates":  [
+                            22.3035,
+                            73.1905
+                        ],
+        "routes":  [
+                       "15A"
+                   ]
+    },
+    {
+        "name":  "Central Bank of India (Raopura)",
+        "coordinates":  [
+                            22.3028,
+                            73.193
+                        ],
+        "routes":  [
+                       "15A"
+                   ]
+    },
+    {
+        "name":  "Kashi Vishwanath Mandir",
+        "coordinates":  [
+                            22.2938,
+                            73.1935
+                        ],
+        "routes":  [
+                       "15A"
+                   ]
+    },
+    {
+        "name":  "Nandi Maharaj Statue",
+        "coordinates":  [
+                            22.2908,
+                            73.1915
+                        ],
+        "routes":  [
+                       "15A"
+                   ]
+    },
+    {
+        "name":  "Diwaliba Society",
+        "coordinates":  [
+                            22.2878,
+                            73.19
+                        ],
+        "routes":  [
+                       "15A"
+                   ]
+    },
+    {
+        "name":  "Kubereshwar Mahadev Mandir",
+        "coordinates":  [
+                            22.282,
+                            73.188
+                        ],
+        "routes":  [
+                       "15A"
+                   ]
+    },
+    {
+        "name":  "GIDC",
+        "coordinates":  [
+                            22.282,
+                            73.188
+                        ],
+        "routes":  [
+                       "15A"
+                   ]
+    },
+    {
+        "name":  "Rosary School",
+        "coordinates":  [
+                            22.3125,
+                            73.188
+                        ],
+        "routes":  [
+                       "18"
+                   ]
+    },
+    {
+        "name":  "Bull Circle / Pavilion Circle",
+        "coordinates":  [
+                            22.315,
+                            73.1935
+                        ],
+        "routes":  [
+                       "18"
+                   ]
+    },
+    {
+        "name":  "Fatehgunj",
+        "coordinates":  [
+                            22.318,
+                            73.198
+                        ],
+        "routes":  [
+                       "18",
+                       "3B",
+                       "25",
+                       "31"
+                   ]
+    },
+    {
+        "name":  "Delux",
+        "coordinates":  [
+                            22.319,
+                            73.193
+                        ],
+        "routes":  [
+                       "18"
+                   ]
+    },
+    {
+        "name":  "Abhilasha Circle",
+        "coordinates":  [
+                            22.32,
+                            73.186
+                        ],
+        "routes":  [
+                       "18"
+                   ]
+    },
+    {
+        "name":  "Chanakya Puri Circle",
+        "coordinates":  [
+                            22.321,
+                            73.1795
+                        ],
+        "routes":  [
+                       "18"
+                   ]
+    },
+    {
+        "name":  "Ayappa Ground / Samras Boys Hostel",
+        "coordinates":  [
+                            22.322,
+                            73.1725
+                        ],
+        "routes":  [
+                       "18"
+                   ]
+    },
+    {
+        "name":  "Harni",
+        "coordinates":  [
+                            22.324,
+                            73.167
+                        ],
+        "routes":  [
+                       "18"
+                   ]
+    },
+    {
+        "name":  "Dumad / Sama Village",
+        "coordinates":  [
+                            22.327,
+                            73.161
+                        ],
+        "routes":  [
+                       "18"
+                   ]
+    },
+    {
+        "name":  "Niji Nursery",
+        "coordinates":  [
+                            22.315,
+                            73.153
+                        ],
+        "routes":  [
+                       "19"
+                   ]
+    },
+    {
+        "name":  "Chhani Jakat Naka",
+        "coordinates":  [
+                            22.3365,
+                            73.1735
+                        ],
+        "routes":  [
+                       "19",
+                       "31"
+                   ]
+    },
+    {
+        "name":  "Chhani 4 Rasta",
+        "coordinates":  [
+                            22.321,
+                            73.181
+                        ],
+        "routes":  [
+                       "19"
+                   ]
+    },
+    {
+        "name":  "Adani Gas CNG Station",
+        "coordinates":  [
+                            22.373,
+                            73.154
+                        ],
+        "routes":  [
+                       "19"
+                   ]
+    },
+    {
+        "name":  "Ranoli",
+        "coordinates":  [
+                            22.392,
+                            73.145
+                        ],
+        "routes":  [
+                       "19"
+                   ]
+    },
+    {
+        "name":  "Sayajigunj (Jan Mahel)",
+        "coordinates":  [
+                            22.325763594822128,
+                            73.203368774978145
+                        ],
+        "routes":  [
+                       "E1",
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Kalaghoda",
+        "coordinates":  [
+                            22.318491154651685,
+                            73.173613444634938
+                        ],
+        "routes":  [
+                       "E1",
+                       "E2",
+                       "E3",
+                       "E4",
+                       "E5",
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Narhari Circle",
+        "coordinates":  [
+                            22.323581698874118,
+                            73.188677009267522
+                        ],
+        "routes":  [
+                       "E1",
+                       "E2",
+                       "E3",
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Fatehgunj Post Office",
+        "coordinates":  [
+                            22.298050131028702,
+                            73.169050379381375
+                        ],
+        "routes":  [
+                       "E1",
+                       "E2",
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Genda Circle",
+        "coordinates":  [
+                            22.3142,
+                            73.1678
+                        ],
+        "routes":  [
+                       "E1",
+                       "25"
+                   ]
+    },
+    {
+        "name":  "Chakli Circle",
+        "coordinates":  [
+                            22.302767885721956,
+                            73.18519890909252
+                        ],
+        "routes":  [
+                       "E1"
+                   ]
+    },
+    {
+        "name":  "Natubhai Circle",
+        "coordinates":  [
+                            22.324633049228257,
+                            73.166020424822648
+                        ],
+        "routes":  [
+                       "E1"
+                   ]
+    },
+    {
+        "name":  "GMERS Hospital",
+        "coordinates":  [
+                            22.319907505232912,
+                            73.189410149957581
+                        ],
+        "routes":  [
+                       "E1"
+                   ]
+    },
+    {
+        "name":  "Gotri Lake",
+        "coordinates":  [
+                            22.3125,
+                            73.1495
+                        ],
+        "routes":  [
+                       "E1",
+                       "16"
+                   ]
+    },
+    {
+        "name":  "Sevasi Village",
+        "coordinates":  [
+                            22.308314378901262,
+                            73.18972604074547
+                        ],
+        "routes":  [
+                       "E1"
+                   ]
+    },
+    {
+        "name":  "Sonarkui",
+        "coordinates":  [
+                            22.287830460941667,
+                            73.19995313043475
+                        ],
+        "routes":  [
+                       "E1"
+                   ]
+    },
+    {
+        "name":  "Sherkhi Village",
+        "coordinates":  [
+                            22.31046162103036,
+                            73.206154451102464
+                        ],
+        "routes":  [
+                       "E1"
+                   ]
+    },
+    {
+        "name":  "Daijipura Village",
+        "coordinates":  [
+                            22.333008407071723,
+                            73.183140537234266
+                        ],
+        "routes":  [
+                       "E1"
+                   ]
+    },
+    {
+        "name":  "Sindhrot Bridge",
+        "coordinates":  [
+                            22.311843489181793,
+                            73.164868635753578
+                        ],
+        "routes":  [
+                       "E1"
+                   ]
+    },
+    {
+        "name":  "Sayajigunj",
+        "coordinates":  [
+                            22.320314145711759,
+                            73.180460985748454
+                        ],
+        "routes":  [
+                       "E2",
+                       "E4",
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Mahesana Nagar Circle",
+        "coordinates":  [
+                            22.334073402358417,
+                            73.18423710581061
+                        ],
+        "routes":  [
+                       "E2",
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Nizampura Depot",
+        "coordinates":  [
+                            22.3265,
+                            73.1825
+                        ],
+        "routes":  [
+                       "E2",
+                       "E3",
+                       "31"
+                   ]
+    },
+    {
+        "name":  "Chhani Jakatnaka Circle",
+        "coordinates":  [
+                            22.304359611951021,
+                            73.198521119465425
+                        ],
+        "routes":  [
+                       "E2"
+                   ]
+    },
+    {
+        "name":  "Prakruti Resort",
+        "coordinates":  [
+                            22.303068906612751,
+                            73.182905137824449
+                        ],
+        "routes":  [
+                       "E2"
+                   ]
+    },
+    {
+        "name":  "Rama Kaka Dairy",
+        "coordinates":  [
+                            22.307542613599264,
+                            73.174170476431627
+                        ],
+        "routes":  [
+                       "E2"
+                   ]
+    },
+    {
+        "name":  "Gurudwara",
+        "coordinates":  [
+                            22.300425557893995,
+                            73.181454374979808
+                        ],
+        "routes":  [
+                       "E2"
+                   ]
+    },
+    {
+        "name":  "Gujarat Public School",
+        "coordinates":  [
+                            22.310877152146084,
+                            73.153066347263632
+                        ],
+        "routes":  [
+                       "E2"
+                   ]
+    },
+    {
+        "name":  "GSFC Fertilizer",
+        "coordinates":  [
+                            22.3565,
+                            73.1535
+                        ],
+        "routes":  [
+                       "E2",
+                       "31"
+                   ]
+    },
+    {
+        "name":  "GSFC University",
+        "coordinates":  [
+                            22.303789053652977,
+                            73.202000470973758
+                        ],
+        "routes":  [
+                       "E2"
+                   ]
+    },
+    {
+        "name":  "Tapi Hotel",
+        "coordinates":  [
+                            22.310858721786275,
+                            73.178741695579134
+                        ],
+        "routes":  [
+                       "E2"
+                   ]
+    },
+    {
+        "name":  "Ranoli Village",
+        "coordinates":  [
+                            22.311605023682027,
+                            73.160683598059848
+                        ],
+        "routes":  [
+                       "E2"
+                   ]
+    },
+    {
+        "name":  "Padamla",
+        "coordinates":  [
+                            22.294092822150169,
+                            73.178204283164561
+                        ],
+        "routes":  [
+                       "E2"
+                   ]
+    },
+    {
+        "name":  "Sakarda",
+        "coordinates":  [
+                            22.302682070029093,
+                            73.179806994008246
+                        ],
+        "routes":  [
+                       "E2"
+                   ]
+    },
+    {
+        "name":  "Nandesari Chokdi",
+        "coordinates":  [
+                            22.295620739279816,
+                            73.206727959932522
+                        ],
+        "routes":  [
+                       "E2"
+                   ]
+    },
+    {
+        "name":  "Abhilasha",
+        "coordinates":  [
+                            22.330531510517687,
+                            73.17055092619475
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Sports Complex",
+        "coordinates":  [
+                            22.322536996618748,
+                            73.1585015431609
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Chanakyapuri",
+        "coordinates":  [
+                            22.320774969660679,
+                            73.1952959094835
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Sama Slaram Mandir",
+        "coordinates":  [
+                            22.294412662155882,
+                            73.180959995900722
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "EME Circle",
+        "coordinates":  [
+                            22.294493130191221,
+                            73.20801573782667
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "VUDA Circle",
+        "coordinates":  [
+                            22.324556641753887,
+                            73.163177296655832
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Amit Nagar",
+        "coordinates":  [
+                            22.3189,
+                            73.2088
+                        ],
+        "routes":  [
+                       "E3",
+                       "3B"
+                   ]
+    },
+    {
+        "name":  "Sama Talav",
+        "coordinates":  [
+                            22.294842857142857,
+                            73.158185807241978
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Sama Canal",
+        "coordinates":  [
+                            22.299970375246893,
+                            73.191149997534026
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Vemali",
+        "coordinates":  [
+                            22.30740341420935,
+                            73.174936536752327
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Dumad Chokdi",
+        "coordinates":  [
+                            22.322534285184989,
+                            73.175522561484684
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Dumad Village",
+        "coordinates":  [
+                            22.332033776608917,
+                            73.18259944417558
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "IOCL Gate",
+        "coordinates":  [
+                            22.293514529067497,
+                            73.199372203376782
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Asoj",
+        "coordinates":  [
+                            22.29384285714286,
+                            73.1812
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Manjusar GIDC Gate",
+        "coordinates":  [
+                            22.313660578569369,
+                            73.1862471882647
+                        ],
+        "routes":  [
+                       "E3"
+                   ]
+    },
+    {
+        "name":  "Kashiba Hospital",
+        "coordinates":  [
+                            22.310807479899172,
+                            73.180445996711825
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Jivan Bharati School",
+        "coordinates":  [
+                            22.281276708517737,
+                            73.176785111814212
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Arya Kanya Vidyalay",
+        "coordinates":  [
+                            22.283158649920228,
+                            73.172800528854893
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Karelibaug Water Tank",
+        "coordinates":  [
+                            22.3105013827566,
+                            73.1852836628208
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Sangam Char Rasta",
+        "coordinates":  [
+                            22.288271905781315,
+                            73.1737921904441
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Airport Circle",
+        "coordinates":  [
+                            22.28115629794247,
+                            73.177761543525364
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Khodiyar Nagar Char Rasta",
+        "coordinates":  [
+                            22.3055,
+                            73.2355
+                        ],
+        "routes":  [
+                       "E4",
+                       "3B"
+                   ]
+    },
+    {
+        "name":  "Vrajdharm Society",
+        "coordinates":  [
+                            22.311211611782227,
+                            73.18582572790541
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Khodiyar Nagar DMart",
+        "coordinates":  [
+                            22.305759558405065,
+                            73.19222072528116
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Sayajipura Talav Chowki",
+        "coordinates":  [
+                            22.30321555596656,
+                            73.180052012299953
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Kamla Nagar Lake",
+        "coordinates":  [
+                            22.328015238553988,
+                            73.19687202897326
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Ajwa Chokdi",
+        "coordinates":  [
+                            22.323046110796124,
+                            73.182092967179685
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Sikandarpura",
+        "coordinates":  [
+                            22.300811552322884,
+                            73.2000732427293
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Madhav Nagar",
+        "coordinates":  [
+                            22.302838372890655,
+                            73.181036224328068
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Nimeta Village",
+        "coordinates":  [
+                            22.298198575207941,
+                            73.1751519199182
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Raval Chokdi",
+        "coordinates":  [
+                            22.283724552686085,
+                            73.187963685107235
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Rayan Talavdi",
+        "coordinates":  [
+                            22.303253995983784,
+                            73.1888546018148
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "Ajwa (Ajwa Garden)",
+        "coordinates":  [
+                            22.299990438483739,
+                            73.17317234462449
+                        ],
+        "routes":  [
+                       "E4"
+                   ]
+    },
+    {
+        "name":  "SSG Hospital",
+        "coordinates":  [
+                            22.323531138264421,
+                            73.185254129408747
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Kunj Plaza",
+        "coordinates":  [
+                            22.285201685351023,
+                            73.193252366838323
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Lalbagh SRP",
+        "coordinates":  [
+                            22.315405660186336,
+                            73.166515578615858
+                        ],
+        "routes":  [
+                       "E5",
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Manjalpur Fatak",
+        "coordinates":  [
+                            22.319229503509177,
+                            73.177490962769653
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Vishwamitri Railway Station Bridge",
+        "coordinates":  [
+                            22.303020493846915,
+                            73.185694092637732
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Muj Mahuda (Shivaji Circle)",
+        "coordinates":  [
+                            22.283523275162413,
+                            73.178524167679953
+                        ],
+        "routes":  [
+                       "E5",
+                       "11A"
+                   ]
+    },
+    {
+        "name":  "Akshar Chowk",
+        "coordinates":  [
+                            22.329662915642743,
+                            73.18858451882474
+                        ],
+        "routes":  [
+                       "E5",
+                       "11A"
+                   ]
+    },
+    {
+        "name":  "BAPS Hospital",
+        "coordinates":  [
+                            22.318954601711972,
+                            73.192187225136053
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Swaminarayan Mandir",
+        "coordinates":  [
+                            22.305205259997052,
+                            73.163731340195966
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Kia Car Showroom",
+        "coordinates":  [
+                            22.326313383865894,
+                            73.19078356695691
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Bil Chokdi",
+        "coordinates":  [
+                            22.320887125005143,
+                            73.190043069250862
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Hazrat Geban Dargah",
+        "coordinates":  [
+                            22.326046211322929,
+                            73.174222289285623
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Water Resource College",
+        "coordinates":  [
+                            22.306358013270959,
+                            73.1708516641385
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Lakshmipura",
+        "coordinates":  [
+                            22.325476824562266,
+                            73.20302631192493
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Sangama",
+        "coordinates":  [
+                            22.291293040710663,
+                            73.170512073825833
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Padra",
+        "coordinates":  [
+                            22.322123585543228,
+                            73.19840815718058
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "M.K. Amin College",
+        "coordinates":  [
+                            22.322246796220377,
+                            73.171090019567174
+                        ],
+        "routes":  [
+                       "E5"
+                   ]
+    },
+    {
+        "name":  "Narmada Bhavan",
+        "coordinates":  [
+                            22.314161469241103,
+                            73.188951411212557
+                        ],
+        "routes":  [
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Kirti Stambh Three Roads",
+        "coordinates":  [
+                            22.28316509901002,
+                            73.194368165301583
+                        ],
+        "routes":  [
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Spandan Circle",
+        "coordinates":  [
+                            22.3202520515964,
+                            73.168112650517543
+                        ],
+        "routes":  [
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Bhavans Circle",
+        "coordinates":  [
+                            22.319013974258656,
+                            73.193045923896179
+                        ],
+        "routes":  [
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Maretha Jambuva MGVCL",
+        "coordinates":  [
+                            22.296702464248551,
+                            73.205406492545478
+                        ],
+        "routes":  [
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Por G.I.D.C.",
+        "coordinates":  [
+                            22.302922921690698,
+                            73.184924204003877
+                        ],
+        "routes":  [
+                       "E6"
+                   ]
+    },
+    {
+        "name":  "Raopura",
+        "coordinates":  [
+                            22.30381,
+                            73.20076
+                        ],
+        "routes":  [
+                       "1"
+                   ]
+    },
+    {
+        "name":  "Tower",
+        "coordinates":  [
+                            22.3005,
+                            73.2045
+                        ],
+        "routes":  [
+                       "1"
+                   ]
+    },
+    {
+        "name":  "Mandvi",
+        "coordinates":  [
+                            22.30015,
+                            73.21066
+                        ],
+        "routes":  [
+                       "1",
+                       "2"
+                   ]
+    },
+    {
+        "name":  "Panigate Tanki",
+        "coordinates":  [
+                            22.2975,
+                            73.2215
+                        ],
+        "routes":  [
+                       "1",
+                       "2"
+                   ]
+    },
+    {
+        "name":  "Nyay Mandir",
+        "coordinates":  [
+                            22.29954,
+                            73.20594
+                        ],
+        "routes":  [
+                       "2",
+                       "5",
+                       "7"
+                   ]
+    },
+    {
+        "name":  "Uma Char Rasta",
+        "coordinates":  [
+                            22.30077,
+                            73.23004
+                        ],
+        "routes":  [
+                       "2"
+                   ]
+    },
+    {
+        "name":  "Vrundavan Char Rasta",
+        "coordinates":  [
+                            22.30015,
+                            73.23844
+                        ],
+        "routes":  [
+                       "3B",
+                       "3C"
+                   ]
+    },
+    {
+        "name":  "Waghodia Road",
+        "coordinates":  [
+                            22.30016,
+                            73.23844
+                        ],
+        "routes":  [
+                       "3B",
+                       "3C"
+                   ]
+    },
+    {
+        "name":  "Panigate",
+        "coordinates":  [
+                            22.29983,
+                            73.2156
+                        ],
+        "routes":  [
+                       "3C",
+                       "5"
+                   ]
+    },
+    {
+        "name":  "Parivar Char Rasta",
+        "coordinates":  [
+                            22.293,
+                            73.23747
+                        ],
+        "routes":  [
+                       "3C"
+                   ]
+    },
+    {
+        "name":  "Mahavir Hall",
+        "coordinates":  [
+                            22.30465,
+                            73.22905
+                        ],
+        "routes":  [
+                       "5"
+                   ]
+    },
+    {
+        "name":  "Kisanwadi",
+        "coordinates":  [
+                            22.30926,
+                            73.22595
+                        ],
+        "routes":  [
+                       "5"
+                   ]
+    },
+    {
+        "name":  "Chokhandi",
+        "coordinates":  [
+                            22.2945,
+                            73.2085
+                        ],
+        "routes":  [
+                       "7"
+                   ]
+    },
+    {
+        "name":  "Pratapnagar",
+        "coordinates":  [
+                            22.2815,
+                            73.21083
+                        ],
+        "routes":  [
+                       "7"
+                   ]
+    },
+    {
+        "name":  "Soma Talav",
+        "coordinates":  [
+                            22.27741,
+                            73.229
+                        ],
+        "routes":  [
+                       "7"
+                   ]
+    },
+    {
+        "name":  "Dabhoi Bypass",
+        "coordinates":  [
+                            22.2735,
+                            73.2415
+                        ],
+        "routes":  [
+                       "7"
+                   ]
+    },
+    {
+        "name":  "Manjalpur",
+        "coordinates":  [
+                            22.27587,
+                            73.18793
+                        ],
+        "routes":  [
+                       "8",
+                       "10A"
+                   ]
+    },
+    {
+        "name":  "Tulsidham Char Rasta",
+        "coordinates":  [
+                            22.2682,
+                            73.1958
+                        ],
+        "routes":  [
+                       "8"
+                   ]
+    },
+    {
+        "name":  "Tarsali",
+        "coordinates":  [
+                            22.25648,
+                            73.20788
+                        ],
+        "routes":  [
+                       "8"
+                   ]
+    },
+    {
+        "name":  "Manjalpur Gam",
+        "coordinates":  [
+                            22.2725,
+                            73.1865
+                        ],
+        "routes":  [
+                       "10"
+                   ]
+    },
+    {
+        "name":  "Makarpura GIDC",
+        "coordinates":  [
+                            22.25958,
+                            73.18315
+                        ],
+        "routes":  [
+                       "10",
+                       "10A"
+                   ]
+    },
+    {
+        "name":  "Darbar Chokdi",
+        "coordinates":  [
+                            22.2665,
+                            73.1855
+                        ],
+        "routes":  [
+                       "10A"
+                   ]
+    },
+    {
+        "name":  "Akota",
+        "coordinates":  [
+                            22.29341,
+                            73.17205
+                        ],
+        "routes":  [
+                       "11A"
+                   ]
+    },
+    {
+        "name":  "Atladara",
+        "coordinates":  [
+                            22.27525,
+                            73.15355
+                        ],
+        "routes":  [
+                       "11A"
+                   ]
+    },
+    {
+        "name":  "Ravipark",
+        "coordinates":  [
+                            22.2712,
+                            73.1448
+                        ],
+        "routes":  [
+                       "11A"
+                   ]
+    },
+    {
+        "name":  "Alkapuri",
+        "coordinates":  [
+                            22.31017,
+                            73.17569
+                        ],
+        "routes":  [
+                       "16"
+                   ]
+    },
+    {
+        "name":  "Race Course Circle",
+        "coordinates":  [
+                            22.3085,
+                            73.1655
+                        ],
+        "routes":  [
+                       "16"
+                   ]
+    },
+    {
+        "name":  "Harinagar",
+        "coordinates":  [
+                            22.3107,
+                            73.15587
+                        ],
+        "routes":  [
+                       "16"
+                   ]
+    },
+    {
+        "name":  "Kalp Vruksh",
+        "coordinates":  [
+                            22.3132,
+                            73.1445
+                        ],
+        "routes":  [
+                       "16"
+                   ]
+    },
+    {
+        "name":  "Yash Complex",
+        "coordinates":  [
+                            22.31516,
+                            73.13933
+                        ],
+        "routes":  [
+                       "16"
+                   ]
+    },
+    {
+        "name":  "Radhe Residency",
+        "coordinates":  [
+                            22.3145,
+                            73.1335
+                        ],
+        "routes":  [
+                       "16"
+                   ]
+    },
+    {
+        "name":  "Subhanpura",
+        "coordinates":  [
+                            22.32139,
+                            73.15498
+                        ],
+        "routes":  [
+                       "25"
+                   ]
+    },
+    {
+        "name":  "Gorwa",
+        "coordinates":  [
+                            22.33549,
+                            73.14858
+                        ],
+        "routes":  [
+                       "25"
+                   ]
+    },
+    {
+        "name":  "ITI Gorwa",
+        "coordinates":  [
+                            22.33239,
+                            73.15244
+                        ],
+        "routes":  [
+                       "25"
+                   ]
+    },
+    {
+        "name":  "Panchvati",
+        "coordinates":  [
+                            22.33788,
+                            73.1426
+                        ],
+        "routes":  [
+                       "25"
+                   ]
+    },
+    {
+        "name":  "Bajwa",
+        "coordinates":  [
+                            22.3745,
+                            73.1435
+                        ],
+        "routes":  [
+                       "31"
+                   ]
+    }
 ]

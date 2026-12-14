@@ -262,20 +262,27 @@
       });
   }
 
+  function isStationHub(stopName) {
+    return stopsEquivalent(stopName, "Station");
+  }
+
   function transferMatches(from, to) {
     const a = canonicalStop(from);
     const b = canonicalStop(to);
-    if (!a || !b || a === b) return [];
-    const fromRoutes = routes.filter(r => r.stops.includes(a));
-    const toRoutes = routes.filter(r => r.stops.includes(b));
-    const results = [];
-    const seen = new Set();
+    if (!a || !b || directEquivalent(a, b)) return [];
+    const findIdx = (r, target) => {
+      const exact = r.stops.indexOf(target);
+      return exact >= 0 ? exact : r.stops.findIndex(s => directEquivalent(s, target));
+    };
+    const fromRoutes = routes.filter(r => findIdx(r, a) >= 0);
+    const toRoutes = routes.filter(r => findIdx(r, b) >= 0);
+    const candidates = [];
 
     for (const r1 of fromRoutes) {
-      const i1 = r1.stops.indexOf(a);
+      const i1 = findIdx(r1, a);
       for (const r2 of toRoutes) {
         if (r1.id === r2.id) continue;
-        const i2 = r2.stops.indexOf(b);
+        const i2 = findIdx(r2, b);
         for (let h1 = 0; h1 < r1.stops.length; h1++) {
           if (h1 === i1) continue;
           const hub1 = r1.stops[h1];
@@ -285,22 +292,38 @@
             if (!stopsEquivalent(hub1, hub2)) continue;
             const leg1Stops = Math.abs(h1 - i1);
             const leg2Stops = Math.abs(i2 - h2);
-            const key = `${r1.id}->${r2.id}`;
-            const score = leg1Stops + leg2Stops + (hub1 === hub2 ? 0 : 1);
-            if (!seen.has(key)) {
-              seen.add(key);
-              results.push({
-                r1, i1, h1, hub1,
-                r2, h2, i2, hub2,
-                totalStops: leg1Stops + leg2Stops,
-                score
-              });
+            const stationHub = isStationHub(hub1) && isStationHub(hub2);
+            const r1Terminal = h1 === 0 || h1 === r1.stops.length - 1;
+            const r2Terminal = h2 === 0 || h2 === r2.stops.length - 1;
+            let score = leg1Stops + leg2Stops + (hub1 === hub2 ? 0 : 1);
+            if (stationHub) {
+              score -= 8;
+              if (r1Terminal && r2Terminal) score -= 4;
             }
+            candidates.push({
+              r1, i1, h1, hub1,
+              r2, h2, i2, hub2,
+              stationHub,
+              totalStops: leg1Stops + leg2Stops,
+              score
+            });
           }
         }
       }
     }
-    return results.sort((x, y) => x.score - y.score).slice(0, 4);
+
+    candidates.sort((x, y) => x.score - y.score || x.totalStops - y.totalStops);
+    const results = [];
+    const seen = new Set();
+    for (const c of candidates) {
+      const key = `${c.r1.id}->${c.r2.id}`;
+      if (!seen.has(key)) {
+        seen.add(key);
+        results.push(c);
+        if (results.length >= 4) break;
+      }
+    }
+    return results;
   }
 
   function toast(msg) {
@@ -378,10 +401,10 @@
   function renderPopularTrips() {
     const trips = [
       { from: "Station", to: "Por GIDC" },
+      { from: "Ayappa Ground / Samras Boys Hostel", to: "Kirti Stambh" },
+      { from: "Station", to: "Waghodia Road" },
       { from: "Sayajigunj (Jan Mahel)", to: "Ajwa (Ajwa Garden)" },
-      { from: "Station", to: "Ranoli" },
-      { from: "Sayajigunj (Jan Mahel)", to: "Sindhrot Bridge" },
-      { from: "Kalaghoda", to: "M.K. Amin College" }
+      { from: "Station", to: "Radhe Residency" }
     ];
     $("popularTrips").innerHTML = trips
       .map((tr, i) => `<button type="button" class="quick-chip" data-trip="${i}">${esc(stopText(tr.from))} → ${esc(stopText(tr.to))}</button>`)
@@ -602,22 +625,178 @@
     });
   }
 
-  function renderTransfers(transfers, fromRaw, toRaw) {
+  const VADODARA_PLACES = {
+    "lakshmi vilas palace": [22.2939, 73.1917],
+    "laxmi vilas palace": [22.2939, 73.1917],
+    "ms university": [22.3133, 73.1865],
+    "maharaja sayajirao university": [22.3133, 73.1865],
+    "sayaji baug": [22.3125, 73.1895],
+    "kamati baug": [22.3125, 73.1895],
+    "kamatibaug": [22.3125, 73.1895],
+    "sursagar lake": [22.3005, 73.2044],
+    "sursagar": [22.3005, 73.2044],
+    "inorbit mall": [22.3220, 73.1658],
+    "vadodara central bus stand": [22.3095, 73.1812],
+    "gsrtc bus stand": [22.3095, 73.1812],
+    "vadodara railway station": [22.3105, 73.1808],
+    "vadodara junction": [22.3105, 73.1808],
+    "kirti mandir": [22.2965, 73.1945],
+    "baroda museum": [22.3128, 73.1892],
+    "eme temple": [22.3282, 73.1912],
+    "vadodara airport": [22.3362, 73.2263],
+    "harni airport": [22.3362, 73.2263],
+    "seven seas mall": [22.3168, 73.1932],
+    "centre square mall": [22.3182, 73.1732],
+    "taksh galaxy mall": [22.3008, 73.2368],
+    "baps swaminarayan mandir atladara": [22.2738, 73.1538],
+    "iskon temple": [22.3092, 73.1562],
+    "iskcon temple": [22.3092, 73.1562],
+    "dandia bazar": [22.2978, 73.1985],
+    "karelibaug": [22.3175, 73.2015],
+    "nizampura": [22.3270, 73.1820],
+    "chhani": [22.3410, 73.1680],
+    "sama": [22.3345, 73.2045],
+    "makarpura": [22.2590, 73.1960],
+    "gotri": [22.3128, 73.1490],
+    "ellora park": [22.3195, 73.1630],
+    "tandalja": [22.2885, 73.1565],
+    "bhayli": [22.2898, 73.1380],
+    "bhaili": [22.2898, 73.1380],
+    "vasna road": [22.3015, 73.1510],
+    "nava yard": [22.3210, 73.1800]
+  };
+
+  function inVadodaraBounds(lat, lon) {
+    return lat >= 22.10 && lat <= 22.45 && lon >= 73.05 && lon <= 73.35;
+  }
+
+  async function geocodePlaceInVadodara(query) {
+    const qNorm = norm(query);
+    if (!qNorm) return null;
+    for (const [k, coords] of Object.entries(VADODARA_PLACES)) {
+      if (norm(k) === qNorm || similarity(query, k) >= 0.88) {
+        return { lat: coords[0], lon: coords[1], label: query };
+      }
+    }
+    const fetchWithTimeout = async url => {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 5000);
+      try {
+        const res = await fetch(url, { signal: ctrl.signal });
+        return res.ok ? await res.json() : null;
+      } catch (e) {
+        return null;
+      } finally {
+        clearTimeout(timer);
+      }
+    };
+    const nom = await fetchWithTimeout(
+      `https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(query + ", Vadodara, Gujarat, India")}&limit=3`
+    );
+    if (Array.isArray(nom)) {
+      for (const item of nom) {
+        const lat = Number(item.lat);
+        const lon = Number(item.lon);
+        if (inVadodaraBounds(lat, lon)) return { lat, lon, label: item.display_name || query };
+      }
+    }
+    const ph = await fetchWithTimeout(
+      `https://photon.komoot.io/api/?q=${encodeURIComponent(query + " Vadodara")}&limit=3`
+    );
+    if (ph && Array.isArray(ph.features)) {
+      for (const f of ph.features) {
+        const [lon, lat] = f.geometry?.coordinates || [];
+        if (Number.isFinite(lat) && Number.isFinite(lon) && inVadodaraBounds(lat, lon)) {
+          return { lat, lon, label: f.properties?.name || query };
+        }
+      }
+    }
+    return null;
+  }
+
+  async function resolveStopOrNearby(raw) {
+    const q = String(raw || "").trim();
+    if (!q) return { canonical: "" };
+    const direct = canonicalStop(q);
+    if (direct) return { canonical: direct };
+
+    const geo = await geocodePlaceInVadodara(q);
+    if (!geo) return { canonical: "", notWithin500m: { query: q } };
+
+    const [nearest] = nearestStops(geo.lat, geo.lon, 1);
+    if (!nearest) return { canonical: "", notWithin500m: { query: q } };
+    const meters = Math.round(nearest.d * 1000);
+    if (meters <= 500) {
+      return {
+        canonical: nearest.s,
+        resolvedFromPlace: { query: q, stop: nearest.s, meters, lat: geo.lat, lon: geo.lon }
+      };
+    }
+    return {
+      canonical: "",
+      notWithin500m: { query: q, nearest: nearest.s, meters, lat: geo.lat, lon: geo.lon }
+    };
+  }
+
+  function formatTemplate(str, vars) {
+    return String(str || "").replace(/\{(\w+)\}/g, (_, k) => (vars[k] !== undefined ? vars[k] : `{${k}}`));
+  }
+
+  function renderNearbyHintHtml(hints) {
+    if (!hints.length) return "";
+    return hints.map(h => {
+      const msg = formatTemplate(t("nearest500mFound"), {
+        place: h.query,
+        stop: stopText(h.stop),
+        meters: h.meters
+      });
+      const gmapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.lat + "," + h.lon)}`;
+      return `
+        <div class="transfer-section is-nearby-hint">
+          <div class="transfer-title">📍 ${esc(msg)}</div>
+          <a class="gmaps-link" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer">🗺️ Google Maps</a>
+        </div>`;
+    }).join("");
+  }
+
+  function renderTransferStatus(kind, contentHtml, hints = []) {
+    const box = $("transferSection");
+    box.className = "transfer-section" + (kind ? ` ${kind}` : "");
+    box.classList.remove("hidden");
+    box.innerHTML = renderNearbyHintHtml(hints) + contentHtml;
+  }
+
+  function renderTransfers(transfers, fromRaw, toRaw, hints = []) {
     const box = $("transferSection");
     if (!transfers.length) {
-      box.classList.add("hidden");
+      box.className = "transfer-section hidden";
       box.innerHTML = "";
       return;
     }
+    const fromLabel = stopText(canonicalStop(fromRaw) || fromRaw);
+    const toLabel = stopText(canonicalStop(toRaw) || toRaw);
+    const primary = transfers[0];
+    const explain = formatTemplate(t("noDirectExplain"), {
+      from: fromLabel,
+      to: toLabel,
+      bus1: primary.r1.number,
+      hub: stopText(primary.hub1),
+      bus2: primary.r2.number,
+      hub2: stopText(primary.hub2)
+    });
+
+    box.className = "transfer-section";
     box.classList.remove("hidden");
     box.innerHTML = `
-      <div class="transfer-title">🔀 ${esc(t("transferFound"))}: ${esc(stopText(canonicalStop(fromRaw) || fromRaw))} → ${esc(stopText(canonicalStop(toRaw) || toRaw))}</div>
+      ${renderNearbyHintHtml(hints)}
+      <div class="transfer-title">🔀 ${esc(t("noDirectTransferTitle"))}: ${esc(fromLabel)} → ${esc(toLabel)}</div>
+      <p class="transfer-explain">${esc(explain)}</p>
       ${transfers.map((tr, idx) => `
         <div class="transfer-card">
           <div><strong>${esc(t("transferAt"))} ${esc(stopText(tr.hub1))}${tr.hub1 !== tr.hub2 ? ` / ${esc(stopText(tr.hub2))}` : ""}</strong> · ${tr.totalStops} ${esc(t("stops"))}</div>
           <div class="transfer-legs">
-            <button type="button" class="transfer-leg-btn" data-tidx="${idx}" data-leg="1">1. ${esc(t("busNo"))} ${esc(tr.r1.number)}: ${esc(stopText(tr.r1.stops[tr.i1]))} → ${esc(stopText(tr.hub1))}</button>
-            <button type="button" class="transfer-leg-btn" data-tidx="${idx}" data-leg="2">2. ${esc(t("busNo"))} ${esc(tr.r2.number)}: ${esc(stopText(tr.hub2))} → ${esc(stopText(tr.r2.stops[tr.i2]))}</button>
+            <button type="button" class="transfer-leg-btn" data-tidx="${idx}" data-leg="1">${esc(t("step1Take"))} ${esc(tr.r1.number)}: ${esc(stopText(tr.r1.stops[tr.i1]))} → ${esc(stopText(tr.hub1))}</button>
+            <button type="button" class="transfer-leg-btn" data-tidx="${idx}" data-leg="2">${esc(t("step2Take"))} ${esc(tr.r2.number)}: ${esc(stopText(tr.hub2))} → ${esc(stopText(tr.r2.stops[tr.i2]))}</button>
           </div>
         </div>
       `).join("")}`;
@@ -635,8 +814,64 @@
     });
   }
 
-  function performSearch() {
-    $("transferSection").classList.add("hidden");
+  function showNoBusBetween(fromLabel, toLabel, hints = []) {
+    renderList([]);
+    const msg = `${esc(t("noBusRunning"))} (${esc(fromLabel)} → ${esc(toLabel)})`;
+    renderTransferStatus("is-empty", `<div class="transfer-title">🚫 ${msg}</div>`, hints);
+    showSearchMessage(`<strong>🚫 ${esc(t("noBusRunning"))}</strong>`);
+  }
+
+  async function runPairSearch(fromRaw, toRaw) {
+    const needsLookup = !canonicalStop(fromRaw) || !canonicalStop(toRaw);
+    if (needsLookup) showSearchMessage(esc(t("searchingPlace")));
+
+    const [resFrom, resTo] = await Promise.all([
+      resolveStopOrNearby(fromRaw),
+      resolveStopOrNearby(toRaw)
+    ]);
+
+    const hints = [];
+    if (resFrom.resolvedFromPlace) hints.push(resFrom.resolvedFromPlace);
+    if (resTo.resolvedFromPlace) hints.push(resTo.resolvedFromPlace);
+
+    if (!resFrom.canonical || !resTo.canonical) {
+      const missing = !resFrom.canonical ? resFrom.notWithin500m : resTo.notWithin500m;
+      const msg = formatTemplate(t("noStopWithin500m"), { place: missing?.query || "" });
+      renderList([]);
+      renderTransferStatus("is-empty", `<div class="transfer-title">🚫 ${esc(msg)}</div>`, hints);
+      showSearchMessage(`<strong>🚫 ${esc(msg)}</strong>`);
+      focusResults();
+      return;
+    }
+
+    const fromStop = resFrom.canonical;
+    const toStop = resTo.canonical;
+    const matches = routeMatches(fromStop, toStop);
+
+    if (matches.length) {
+      renderList(matches.map(x => x.r));
+      renderTransferStatus(
+        "is-direct",
+        `<div class="transfer-title">✅ ${esc(t("directBusAvailable"))}: ${esc(stopText(fromStop))} → ${esc(stopText(toStop))}</div>`,
+        hints
+      );
+      selectRoute(matches[0].r.id, false, matches[0].ai, matches[0].bi);
+    } else {
+      const transfers = transferMatches(fromStop, toStop);
+      if (transfers.length) {
+        const involved = [...new Map(transfers.flatMap(tr => [[tr.r1.id, tr.r1], [tr.r2.id, tr.r2]])).values()];
+        renderList(involved);
+        renderTransfers(transfers, fromStop, toStop, hints);
+        selectRoute(transfers[0].r1.id, false, transfers[0].i1, transfers[0].h1);
+      } else {
+        showNoBusBetween(stopText(fromStop), stopText(toStop), hints);
+      }
+    }
+    focusResults();
+  }
+
+  async function performSearch() {
+    $("transferSection").className = "transfer-section hidden";
     $("transferSection").innerHTML = "";
 
     if (state.mode === "bus") {
@@ -662,29 +897,31 @@
       }
       const parts = splitRouteQuery(raw);
       if (parts) {
-        const matches = routeMatches(parts[0], parts[1]);
-        renderList(matches.map(x => x.r));
-        if (matches.length) {
-          selectRoute(matches[0].r.id, false, matches[0].ai, matches[0].bi);
-        } else {
-          const transfers = transferMatches(parts[0], parts[1]);
-          renderTransfers(transfers, parts[0], parts[1]);
-          if (transfers.length) {
-            selectRoute(transfers[0].r1.id, false, transfers[0].i1, transfers[0].h1);
-          } else {
-            showSearchMessage(`${t("noMatch")}<br>${esc(t("both"))}`);
-          }
-        }
+        await runPairSearch(parts[0], parts[1]);
+        return;
+      }
+      const preset = $("from").dataset.canonical;
+      const res = preset ? { canonical: preset } : await resolveStopOrNearby(raw);
+      if (!res.canonical) {
+        const msg = formatTemplate(t("noStopWithin500m"), { place: raw });
+        renderList([]);
+        renderTransferStatus("is-empty", `<div class="transfer-title">🚫 ${esc(msg)}</div>`);
+        showSearchMessage(`<strong>🚫 ${esc(msg)}</strong>`);
+        focusResults();
+        return;
+      }
+      const target = res.canonical;
+      const hints = res.resolvedFromPlace ? [res.resolvedFromPlace] : [];
+      const matches = routes.filter(r => r.stops.includes(target));
+      renderList(matches);
+      if (hints.length) {
+        renderTransferStatus("is-direct", `<div class="transfer-title">✅ ${esc(stopText(target))} (${matches.length} ${esc(t("buses"))})</div>`, hints);
+      }
+      if (matches.length) {
+        const idx = matches[0].stops.indexOf(target);
+        selectRoute(matches[0].id, false, idx, idx);
       } else {
-        const target = $("from").dataset.canonical || canonicalStop(raw);
-        const matches = target ? routes.filter(r => r.stops.includes(target)) : [];
-        renderList(matches);
-        if (matches.length) {
-          const idx = matches[0].stops.indexOf(target);
-          selectRoute(matches[0].id, false, idx, idx);
-        } else {
-          showSearchMessage(t("noMatch"));
-        }
+        showSearchMessage(t("noMatch"));
       }
       focusResults();
       return;
@@ -693,10 +930,23 @@
     if (state.mode === "nearby") {
       const raw = $("from").value.trim();
       if (raw) {
-        const target = $("from").dataset.canonical || canonicalStop(raw);
-        if (!target) { showSearchMessage(t("noMatch")); return; }
+        const preset = $("from").dataset.canonical;
+        const res = preset ? { canonical: preset } : await resolveStopOrNearby(raw);
+        if (!res.canonical) {
+          const msg = formatTemplate(t("noStopWithin500m"), { place: raw });
+          renderList([]);
+          renderTransferStatus("is-empty", `<div class="transfer-title">🚫 ${esc(msg)}</div>`);
+          showSearchMessage(`<strong>🚫 ${esc(msg)}</strong>`);
+          focusResults();
+          return;
+        }
+        const target = res.canonical;
+        const hints = res.resolvedFromPlace ? [res.resolvedFromPlace] : [];
         const rs = routes.filter(r => r.stops.includes(target));
         renderList(rs);
+        if (hints.length) {
+          renderTransferStatus("is-direct", `<div class="transfer-title">✅ ${esc(stopText(target))} (${rs.length} ${esc(t("buses"))})</div>`, hints);
+        }
         if (rs.length) {
           const r = rs[0];
           const i = r.stops.indexOf(target);
@@ -723,23 +973,7 @@
     }
     if (!from || !to) { toast(t("bothRequired")); return; }
 
-    const matches = routeMatches(from, to);
-    if (matches.length) {
-      renderList(matches.map(x => x.r));
-      selectRoute(matches[0].r.id, false, matches[0].ai, matches[0].bi);
-    } else {
-      const transfers = transferMatches(from, to);
-      if (transfers.length) {
-        const involved = [...new Map(transfers.flatMap(tr => [[tr.r1.id, tr.r1], [tr.r2.id, tr.r2]])).values()];
-        renderList(involved);
-        renderTransfers(transfers, from, to);
-        selectRoute(transfers[0].r1.id, false, transfers[0].i1, transfers[0].h1);
-      } else {
-        renderList([]);
-        showSearchMessage(`${esc(t("noMatch"))}<br>${esc(t("both"))}`);
-      }
-    }
-    focusResults();
+    await runPairSearch(from, to);
   }
 
   function splitRouteQuery(raw) {
